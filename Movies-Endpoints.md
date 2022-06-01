@@ -7,11 +7,11 @@
 <details>
  <summary><code>GET</code> <code><b>/movies/</b></code></summary>
 
-#### 📑 Parameters
+#### Parameters
 > | name | type | required |
 > |---|---|---|
 > | None | -- | NO |
-#### 🔙 Response
+#### Response
 > | CODE | Description |
 > |---|---|
 > | 200 OK | Response: {} JSON |
@@ -83,7 +83,7 @@
 ##### Example
 | 201 CREATED | 404 NOT FOUND |
 | --- | --- |
-| <code>{ 'data': { ... } } </code> | <code>{  'message': 'Movie not found' }</code> |
+| <code>{ 'title': 'Animales Fantasticos', ... } </code> | <code>{  'message': 'Movie not found' }</code> |
 
 #### Example CURL
 > ```javascript
@@ -91,7 +91,7 @@
 > ```
 </details>
 
-### Actualizar una película
+### Actualizar parcialmente una película
 <details>
  <summary><code>PUT</code> <code><b>/movies/{id}</b></code></summary>
 
@@ -99,11 +99,11 @@
 > | name | type | required |
 > |---|---|---|
 > | id| int | True |
-> | title | string | True |
-> | year | int | True |
-> | resume | string | True |
-> | rating | double | False |
-> | count_reviews | int| False |
+> | title | string | Optional |
+> | year | int | Optional |
+> | resume | string | Optional |
+> | rating | double | Optional |
+> | count_reviews | int| Optional |
 
 #### Response
 > | CODE | Description |
