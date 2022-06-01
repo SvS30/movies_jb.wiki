@@ -8,6 +8,8 @@ Este proyecto esta desarrollado mediante **Django Rest Framework**, con el objet
 - [<code>PUT</code> Actualizar parcialmente una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#actualizar-parcialmente-una-pel%C3%ADcula)
 - [<code>DELETE</code> Eliminar una película](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#eliminar-una-pel%C3%ADcula)
 ### Genres
-### User Actions
+### [User Actions](https://github.com/SvS30/movies_jb/wiki/UserActions-Endpoints)
+- [<code>POST</code> Crear una Review.](https://github.com/SvS30/movies_jb/wiki/UserActions-Endpoints#crear-una-review)
+- [<code>POST</code> Agregar una película a favoritos.](https://github.com/SvS30/movies_jb/wiki/UserActions-Endpoints#agregar-una-pel%C3%ADcula-a-favoritos)
 ### Movie Images
 ### Movie Genres
