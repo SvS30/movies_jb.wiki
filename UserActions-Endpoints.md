@@ -3,7 +3,7 @@
 - Template adoptado por: [azagniotov/beautiful.rest.api.docs.in.markdown.md](https://gist.github.com/azagniotov/a4b16faf0febd12efbc6c3d7370383a6)
 - BASE URL: `api/v1/`
 ***
-### Create a Review
+### Crear una Review
 <details>
   <summary><code>POST</code>  <code><b>user-actions/post-review</b></code></summary>
 
@@ -30,7 +30,7 @@
 > ```
 </details>
 
-### Add Movie to User's Favorites
+### Agregar una película a favoritos
 <details>
   <summary><code>POST</code>  <code><b>user-actions/movie-favorite</b></code></summary>
 
