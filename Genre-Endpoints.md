@@ -23,16 +23,19 @@
     "movies": [
         "Acción: John Wick (UN BUEN DÍA PARA MATAR) - 2014"
     ]
-  }
+  },
+  {
+    ...
+  },
 ]
 ```
-#### Example CURL
+#### Example cURL
 > ```javascript
 >  curl -X GET http://localhost/api/v1/genres/
 > ```
 </details>
 
-### Crear un genero
+### Crear un genero.
 <details>
  <summary><code>POST</code> <code><b>genres/</b></code></summary>
 
@@ -50,7 +53,7 @@
 | --- | --- |
 | <code>{ 'message': 'Genre created successfully', 'data': { ... } }</code> | <code>{ 'message': 'Error in saved to new Genre', 'errors': { ... } }</code> |
 
-#### Example CURL
+#### Example cURL
 > ```javascript
 >  curl -X POST -H "Content-Type: application/json" -d '{"name": "Aventura"}' http://localhost/api/v1/genres/
 > ```
@@ -75,13 +78,13 @@
 | --- | --- |
 | <code>{ "name": "Acción", "movies": [ "Acción: John Wick (UN BUEN DÍA PARA MATAR) - 2014" ] }</code> | <code>{ 'message': 'Genre not found' }</code> |
 
-#### Example CURL
+#### Example cURL
 > ```javascript
 >  curl -X GET -H "Content-Type: application/json" http://localhost/api/v1/genres/{id}
 > ```
 </details>
 
-### Actualizar parcialmente un genero
+### Actualizar parcialmente un genero.
 <details>
  <summary><code>PUT</code> <code><b>genres/{id}</b></code></summary>
 
@@ -102,15 +105,15 @@
 | --- | --- | --- |
 | <code>{ 'message': 'Genre with ID:{id} was updated successfully', 'data': { ... } }</code> | <code>{ 'message': 'Error in update the genre with ID: {id}', 'errors': { ... } }</code> | <code>{ 'message': 'Genre not found' }</code> |
 
-#### Example CURL
+#### Example cURL
 > ```javascript
 >  curl -X PUT -H "Content-Type: application/json" -d '{"name": "Comedia"}' http://localhost/api/v1/genres/{id}
 > ```
 </details>
 
-### Eliminar un genero
+### Eliminar un genero.
 <details>
- <summary><code>DELETE</code> <code><b>genres/{id}</b></code></summary>
+ <summary><code>DEL</code> <code><b>genres/{id}</b></code></summary>
 
 #### Parameters
 > | name | type | required |
@@ -127,7 +130,7 @@
 | --- | --- |
 | <code>{ 'message': 'Genre with ID:{id} was deleted successfully' }</code> | <code>{ 'message': 'Genre not found' }</code> |
 
-#### Example CURL
+#### Example cURL
 > ```javascript
 >  curl -X DELETE -H "Content-Type: application/json" http://localhost/api/v1/genres/{id}
 > ```
