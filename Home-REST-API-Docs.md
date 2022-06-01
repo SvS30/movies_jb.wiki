@@ -1,15 +1,25 @@
 Este proyecto esta desarrollado mediante **Django Rest Framework**, con el objetivo de almacenar información relacionada con películas y acciones con sus usuarios.
 
 ## Indice
-### [Movies Endpoints](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints).
+### [Movies Endpoints](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints)
 - [<code>GET</code> Lista de películas con sus imágenes, géneros y reseñas.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#lista-de-pel%C3%ADculas-con-sus-im%C3%A1genes-g%C3%A9neros-y-rese%C3%B1as)
 - [<code>POST</code> Crear una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#crear-una-pel%C3%ADcula)
 - [<code>GET</code> Obtener una película con sus imágenes, géneros y reviews.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#obtener-una-pel%C3%ADcula-con-sus-im%C3%A1genes-g%C3%A9neros-y-reviews)
 - [<code>PUT</code> Actualizar parcialmente una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#actualizar-parcialmente-una-pel%C3%ADcula)
-- [<code>DELETE</code> Eliminar una película](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#eliminar-una-pel%C3%ADcula)
-### Genres
+- [<code>DELETE</code> Eliminar una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#eliminar-una-pel%C3%ADcula)
+### [Genres Endpoints](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints)
+- [<code>GET</code> Lista de géneros y sus películas.](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints#lista-de-g%C3%A9neros-y-sus-pel%C3%ADculas)
+- [<code>POST</code> Crear un genero.](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints#crear-un-genero)
+- [<code>GET</code> Obtener un genero y sus películas.](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints#obtener-un-genero-y-sus-pel%C3%ADculas)
+- [<code>PUT</code> Actualizar parcialmente un genero.](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints#actualizar-parcialmente-un-genero)
+- [<code>DEL</code> Eliminar un genero.](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints#eliminar-un-genero)
 ### [User Actions](https://github.com/SvS30/movies_jb/wiki/UserActions-Endpoints)
 - [<code>POST</code> Crear una Review.](https://github.com/SvS30/movies_jb/wiki/UserActions-Endpoints#crear-una-review)
 - [<code>POST</code> Agregar una película a favoritos.](https://github.com/SvS30/movies_jb/wiki/UserActions-Endpoints#agregar-una-pel%C3%ADcula-a-favoritos)
-### Movie Images
-### Movie Genres
+### [MovieImages](https://github.com/SvS30/movies_jb/wiki/MovieImage-Endpoints)
+- [<code>POST</code> Subir una imagen a una película.](https://github.com/SvS30/movies_jb/wiki/MovieImage-Endpoints#subir-una-imagen-a-una-pel%C3%ADcula)
+- [<code>DEL</code> Eliminar una imagen de una película.](https://github.com/SvS30/movies_jb/wiki/MovieImage-Endpoints#eliminar-una-imagen-de-una-pel%C3%ADcula)
+### [GenreMovie](https://github.com/SvS30/movies_jb/wiki/GenreMovie-Endpoints)
+- [<code>POST</code> Asignar genero a una película.](https://github.com/SvS30/movies_jb/wiki/GenreMovie-Endpoints#asignar-genero-a-una-pel%C3%ADcula)
+- [<code>PUT</code> Actualizar genero a una película.](https://github.com/SvS30/movies_jb/wiki/GenreMovie-Endpoints#actualizar-genero-a-una-pel%C3%ADcula)
+- [<code>DEL</code> Eliminar genero a una película.](https://github.com/SvS30/movies_jb/wiki/GenreMovie-Endpoints#eliminar-genero-a-una-pel%C3%ADcula)
