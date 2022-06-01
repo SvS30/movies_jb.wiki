@@ -10,8 +10,8 @@
 #### 📑 Parameters
 > | name | type | required |
 > |---|---|---|
-> | user | integer | True |
-> | movie | integer | True |
+> | user | int | True |
+> | movie | int | True |
 > | rating | double | True |
 > | text | string | True |
 #### 🔙 Response
@@ -37,8 +37,8 @@
 #### 📑 Parameters
 > | name | type | required |
 > |---|---|---|
-> | user | integer | True |
-> | movie | integer | True |
+> | user | int | True |
+> | movie | int | True |
 #### 🔙 Response
 > | CODE | Description |
 > |---|---|
