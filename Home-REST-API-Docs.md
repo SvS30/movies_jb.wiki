@@ -6,7 +6,7 @@ Este proyecto esta desarrollado mediante **Django Rest Framework**, con el objet
 - [<code>POST</code> Crear una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#crear-una-pel%C3%ADcula)
 - [<code>GET</code> Obtener una película con sus imágenes, géneros y reviews.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#obtener-una-pel%C3%ADcula-con-sus-im%C3%A1genes-g%C3%A9neros-y-reviews)
 - [<code>PUT</code> Actualizar parcialmente una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#actualizar-parcialmente-una-pel%C3%ADcula)
-- [<code>DELETE</code> Eliminar una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#eliminar-una-pel%C3%ADcula)
+- [<code>DEL</code> Eliminar una película.](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints#eliminar-una-pel%C3%ADcula)
 ### [Genres Endpoints](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints)
 - [<code>GET</code> Lista de géneros y sus películas.](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints#lista-de-g%C3%A9neros-y-sus-pel%C3%ADculas)
 - [<code>POST</code> Crear un genero.](https://github.com/SvS30/movies_jb/wiki/Genre-Endpoints#crear-un-genero)
