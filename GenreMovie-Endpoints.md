@@ -21,7 +21,7 @@
 | 201 CREATED | 400 BAD REQUEST |
 | --- | --- |
 | <code>{ 'message': 'Genre assigned at Movie successfully', 'data': { ... } }</code> | <code>{ 'message': 'Error assigning the genre to the movie', 'errors': { ... } }</code> |
-#### Example CURL
+#### Example cURL
 > ```javascript
 >  curl -X POST -H "Content-Type: application/json" -d '{ "movie": 1, "genre": 1 }' http://localhost/api/v1/genres/assignment-to-movie
 > ```
@@ -46,7 +46,7 @@
 | 201 CREATED | 400 BAD REQUEST | 404 NOT FOUND |
 | --- | --- | --- |
 | <code>{ 'message': 'The record with ID:{id} was updated successfully', 'data': { ... } }</code> | <code>{ 'message': 'Error in update the record with ID: {id}', 'errors': { ... } }</code> | <code>{ 'message': 'The record with ID:{id} not found' }</code> |
-#### Example CURL
+#### Example cURL
 > ```javascript
 >  curl -X PUT -H "Content-Type: application/json" -d '{ "movie": 1, "genre": 1 }' http://localhost/api/v1/genres/details/{id}
 > ```
@@ -69,8 +69,8 @@
 | 200 OK | 404 NOT FOUND |
 | --- | --- |
 | <code>{ 'message': 'The record with ID:{id} was deleted successfully' }</code> | <code>{ 'message': 'The record with ID:{id} not found' }</code> |
-#### Example CURL
+#### Example cURL
 > ```javascript
->  curl -X DEL -H "Content-Type: application/json" http://localhost/api/v1/genres/details/{id}
+>  curl -X DELETE -H "Content-Type: application/json" http://localhost/api/v1/genres/details/{id}
 > ```
 </details>
