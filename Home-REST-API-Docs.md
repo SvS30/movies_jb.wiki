@@ -1,4 +1,4 @@
-Este proyecto esta desarrollado mediante **Django Rest Framework**, con el objetivo de almacenar información relacionada con películas y acciones con sus usuarios.
+Este proyecto esta desarrollado mediante **Django Rest Framework**, con el objetivo de almacenar información relacionada con películas y acciones con sus usuarios. **No se implemento autenticación**
 
 ## Indice
 ### [Movies Endpoints](https://github.com/SvS30/movies_jb/wiki/Movies-Endpoints)
